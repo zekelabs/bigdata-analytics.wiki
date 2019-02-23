@@ -12,5 +12,9 @@
 3. Install spark. This will be installed in local machine by simply downloading & untaring
 * Java should be installed for pyspark to work
 
+4. Install Kafka
+* Download & untar.
+* Run zookeeeper & kafka server
+
 
 
